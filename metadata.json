@@ -1,0 +1,6 @@
+{
+  "name": "PintarKidz",
+  "description": "Aplikasi edukasi interaktif dan menyenangkan untuk anak-anak usia 4-8 tahun, mencakup Abjad Interaktif, Belajar Bahasa (Inggris & Lampung), Asah Otak, dan Baca Komik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
